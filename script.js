@@ -1,10 +1,10 @@
 const rovers = [
-    { id: "R-o1", zone: "Library",      status: "offline", battery: 100, temperature: 32, sonar: 120, speed: 1.2, distance: 2.0 },
-    { id: "R-o2", zone: "Admin Block",  status: "online", battery: 50, temperature: 22, sonar: 100, speed: 2.2, distance: 5.0},
-    { id: "R-o3", zone: "R&D Block",    status: "online", battery: 30, temperature: 42, sonar: 110, speed: 3.2, distance: 0.4 },
-    { id: "R-o4", zone: "Hostel Gate",  status: "online", battery: 40, temperature: 32, sonar: 135, speed: 1.8, distance: 0.9 },
-    { id: "R-o5", zone: "Food Court",   status: "online", battery: 20, temperature: 36, sonar: 128, speed: 1.6, distance: 8.8 },
-    { id: "R-o6", zone: "sports arena", status: "offline", battery: 88, temperature: 40, sonar: 150, speed: 1.4, distance: 1.4 },
+    { id: "R-01", zone: "Library",      status: "offline", battery: 100, temperature: 32, sonar: 120, speed: 1.2, distance: 2.0 },
+    { id: "R-02", zone: "Admin Block",  status: "online", battery: 50, temperature: 22, sonar: 100, speed: 2.2, distance: 5.0},
+    { id: "R-03", zone: "R&D Block",    status: "online", battery: 30, temperature: 42, sonar: 110, speed: 3.2, distance: 0.4 },
+    { id: "R-04", zone: "Hostel Gate",  status: "online", battery: 40, temperature: 32, sonar: 135, speed: 1.8, distance: 0.9 },
+    { id: "R-05", zone: "Food Court",   status: "online", battery: 20, temperature: 36, sonar: 128, speed: 1.6, distance: 8.8 },
+    { id: "R-06", zone: "sports arena", status: "offline", battery: 88, temperature: 40, sonar: 150, speed: 1.4, distance: 1.4 },
 ];
 
 let selectedRover = rovers[0];
